@@ -1,0 +1,35 @@
+# Ren'Py local/generated
+/game/cache/
+/game/saves/
+/saves/
+*.rpyc
+*.rpymc
+/log.txt
+/traceback.txt
+/errors.txt
+*.save
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+/dists/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local credentials and tooling configuration
+.env
+.env.*
+!.env.example
+.mcp.json
+*.pem
+*.key
+
+# Restricted development material (keep securely elsewhere)
+docs/private/
+private/
+gddespa.md
+gddingles.md
